@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Altis Journeys | Experiências de Luxo</title>
+    <meta name="description" content="Descubra experiências exclusivas e roteiros de luxo ao redor do mundo.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Altis Journeys</div>
+    <div class="menu">
+        <a href="#roteiros">Roteiros</a>
+        <a href="#experiencias">Experiências</a>
+        <a href="#blog">Conteúdo</a>
+        <a href="#contato">Contato</a>
+    </div>
+</nav>
+
+<header>
+    <div class="hero">
+        <h1>Explore o mundo com exclusividade</h1>
+        <p>Viagens de luxo, experiências únicas e roteiros inesquecíveis</p>
+        <a href="#roteiros" class="btn">Descobrir</a>
+    </div>
+</header>
+
+<section class="about">
+    <h2 class="section-title">Sobre</h2>
+    <p>
+        A Altis Journeys nasce com o propósito de transformar viagens em experiências memoráveis.
+        Com uma curadoria refinada, conectamos viajantes aos destinos mais exclusivos do mundo,
+        sempre priorizando conforto, sofisticação e autenticidade.
+    </p>
+</section>
+
+<section id="roteiros">
+    <h2 class="section-title">Roteiros Selecionados</h2>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd">
+            <div class="card-content">
+                <h3>Maldivas Privativas</h3>
+                <p>Isolamento, luxo e águas cristalinas.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+            <div class="card-content">
+                <h3>Paris Exclusiva</h3>
+                <p>Arte, cultura e alta gastronomia.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c">
+            <div class="card-content">
+                <h3>Dubai Premium</h3>
+                <p>Luxo contemporâneo e experiências únicas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="experiencias">
+    <h2 class="section-title">Experiências</h2>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0">
+            <div class="card-content">
+                <h3>Gastronomia</h3>
+                <p>Restaurantes premiados e chefs renomados.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc">
+            <div class="card-content">
+                <h3>Entretenimento</h3>
+                <p>Eventos e experiências VIP.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8">
+            <div class="card-content">
+                <h3>Compras</h3>
+                <p>Boutiques e marcas exclusivas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Diferenciais</h2>
+
+    <div class="grid">
+        <div class="card">
+            <div class="card-content">
+                <h3>Curadoria Premium</h3>
+                <p>Seleção rigorosa de destinos e experiências.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>Personalização</h3>
+                <p>Roteiros adaptados ao perfil do viajante.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>Exclusividade</h3>
+                <p>Acesso a experiências únicas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="blog">
+    <h2 class="section-title">Conteúdo</h2>
+
+    <div class="blog-post">
+        <h3>Como viajar com milhas no alto padrão</h3>
+        <p>Estratégias inteligentes para otimizar benefícios.</p>
+    </div>
+
+    <div class="blog-post">
+        <h3>Destinos exclusivos pouco explorados</h3>
+        <p>Experiências únicas fora do óbvio.</p>
+    </div>
+</section>
+
+<section class="cta" id="contato">
+    <h2>Comece sua jornada</h2>
+    <p>Entre em contato para descobrir experiências personalizadas</p>
+    <button class="btn" onclick="abrirModal()">Solicitar contato</button>
+</section>
+
+<footer>
+    © 2026 Altis Journeys — Projeto de Portfólio
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <p>Este site foi desenvolvido como projeto de portfólio para fins de demonstração e estudo, portanto, não existe algum meio de contato ou empresa real.</p>
+        <button onclick="fecharModal()">Fechar</button>
+    </div>
+</div>
+
+<script>
+function abrirModal() {
+    document.getElementById("modal").style.display = "flex";
+}
+
+function fecharModal() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
