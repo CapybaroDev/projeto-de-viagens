@@ -26,6 +26,7 @@ nav {
     backdrop-filter: blur(10px);
     z-index: 1000;
     border-bottom: 1px solid rgba(255,255,255,0.1);
+    animation: fadeIn 2.5s ease;
 }
 
 .logo {
@@ -45,12 +46,36 @@ nav {
 /* HERO */
 header {
     height: 100vh;
-    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.85)),
-    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover;
+    background: linear-gradient(rgba(0,0,0,0.80), rgba(0,0,0,0.80)),
+    url('/assets/praia.jpeg') center/cover;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
+}
+
+@keyframes fadeInAn{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+.hero{
+    animation: fadeInAn 2.5s ease;
 }
 
 .hero h1 {
@@ -99,6 +124,14 @@ section {
     background: #111;
     border-radius: 10px;
     overflow: hidden;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.5s ease;
+}
+
+.card.show {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 .card img {
@@ -109,6 +142,10 @@ section {
 
 .card-content {
     padding: 20px;
+}
+
+.about p{
+    font-size: 23px;
 }
 
 /* BLOG */
@@ -162,4 +199,166 @@ footer {
     background: gold;
     border: none;
     cursor: pointer;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 1024px) {
+
+    nav {
+        padding: 20px 5%;
+    }
+
+    section {
+        padding: 80px 5%;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .about p {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .menu a {
+        margin-left: 0;
+    }
+
+    header {
+        padding: 0 20px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .about p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .cta {
+        padding: 40px 20px;
+    }
+
+    .modal-content {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .card-content h3 {
+        font-size: 1.1rem;
+    }
+
+    .card-content p {
+        font-size: 0.9rem;
+    }
+
+    .about p {
+        font-size: 16px;
+    }
+}
+
+/* TELAS GRANDES */
+@media (min-width: 1600px) {
+
+    nav {
+        padding: 25px 12%;
+    }
+
+    section {
+        padding: 120px 12%;
+    }
+
+    .hero h1 {
+        font-size: 4.5rem;
+    }
+
+    .hero p {
+        font-size: 1.4rem;
+    }
+
+    .section-title {
+        font-size: 3rem;
+    }
+
+    .grid {
+        gap: 35px;
+    }
+
+    .card img {
+        height: 300px;
+    }
+
+    .card-content {
+        padding: 30px;
+    }
+
+    .card-content h3 {
+        font-size: 1.6rem;
+    }
+
+    .card-content p {
+        font-size: 1.05rem;
+    }
+
+    .about p {
+        font-size: 28px;
+        line-height: 1.8;
+        max-width: 1400px;
+    }
+
+    .btn {
+        padding: 16px 36px;
+        font-size: 1.05rem;
+    }
+
+    footer {
+        font-size: 1rem;
+    }
 }
